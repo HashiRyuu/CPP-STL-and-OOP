@@ -1,0 +1,14 @@
+build/
+cmake-build-*/
+.vs/
+.vscode/
+*.o
+*.obj
+*.a
+*.lib
+*.exe
+*.out
+*.pdb
+*.ilk
+.DS_Store
+Thumbs.db
